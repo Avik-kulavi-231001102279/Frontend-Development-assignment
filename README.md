@@ -1,6 +1,6 @@
 # React Development Assignments
 
-A collection of **7 React.js assignments** covering the fundamentals of React development, including JSX, reusable components, Props, State Management, API Integration, Context API, React Router, Authentication, and Protected Routes.
+A collection of **13 React.js assignments** covering core to advanced frontend development, including JSX, reusable components, Props, State Management, API Integration, Context API, React Router, Authentication, Data Visualization, CRUD with REST APIs, and Redux Toolkit with Testing.
 
 These projects were developed as part of **Frontend Development / React Development coursework**.
 
@@ -8,15 +8,21 @@ These projects were developed as part of **Frontend Development / React Developm
 
 ## 📚 Assignments Overview
 
-| Assignment   | Project                        | Main Concepts                                   |
-| ------------ | ------------------------------ | ----------------------------------------------- |
-| Assignment 1 | Personal Portfolio             | React Environment, JSX, Components, CSS         |
-| Assignment 2 | Student Information Management | Props, Reusable Components, Data Passing        |
-| Assignment 3 | Farm Employee Directory        | useState, Events, Conditional Rendering         |
-| Assignment 4 | Weather Dashboard              | API, Fetch, Async/Await, useEffect              |
-| Assignment 5 | Online Shopping Cart           | useReducer, Context API, State Management       |
-| Assignment 6 | Task Manager                   | React Router, Nested Routes, Dynamic Routes     |
-| Assignment 7 | Authentication System          | Local Storage, Route Protection, Authentication |
+| Assignment    | Project                              | Main Concepts                                                 |
+| ------------- | ------------------------------------ | ------------------------------------------------------------- |
+| Assignment 1  | Personal Portfolio                   | React Environment, JSX, Components, CSS                       |
+| Assignment 2  | Student Information Management       | Props, Reusable Components, Data Passing                      |
+| Assignment 3  | Farm Employee Directory              | useState, Events, Conditional Rendering                       |
+| Assignment 4  | Weather Dashboard                    | API, Fetch, Async/Await, useEffect                            |
+| Assignment 5  | Online Shopping Cart                 | useReducer, Context API, State Management                     |
+| Assignment 6  | Task Manager                         | React Router, Nested Routes, Dynamic Routes                   |
+| Assignment 7  | Authentication System                | Local Storage, Route Protection, Authentication               |
+| Assignment 8  | Expense Tracker                      | Forms, Controlled Components, Charts, CSV Export              |
+| Assignment 9  | Blog Application                     | CRUD, REST API, Axios, JSON Server                            |
+| Assignment 10 | Movie Search Application             | Third-party APIs, Debouncing, Search Optimization, Pagination |
+| Assignment 11 | React Dashboard                      | Dashboard Design, Charts, Tables, Material UI                 |
+| Assignment 12 | E-Commerce Application               | Redux Toolkit, Entity Adapter, Async Thunks, Middleware       |
+| Assignment 13 | Student Attendance Management System | Redux Toolkit, Multi-Slice Store, Selectors, Reports & Charts |
 
 ---
 
@@ -440,6 +446,263 @@ The project simulates JWT-based authentication validation on the frontend for ed
 
 ---
 
+# 💸 Assignment 8: Expense Tracker
+
+## 📌 Problem Statement
+
+Develop a responsive Expense Tracker Single Page Application (SPA) using React to record, manage, categorize, search, filter, and analyze income and expenses.
+
+## 🎯 Prerequisites
+
+* Forms
+* Controlled Components
+* Charts
+
+## ✨ Features
+
+* Add Expense & Income
+* Delete Expense
+* Monthly Summary
+* Search & Category Filter
+* Pie Chart for Expenses by Category
+* Bar Chart for Income vs Expense
+* Line Chart for Per-Day Expenses Trend
+* Export CSV
+* Persist Data with `localStorage`
+
+## 🧩 Main Concepts
+
+* Controlled Forms
+* Data Visualization (Pie, Bar, Line Charts)
+* Filtering & Monthly Aggregation
+* CSV Export
+* `localStorage` Persistence
+* Responsive SPA Design
+
+## 🛠️ Technologies
+
+* React.js
+* Recharts
+* Redux Toolkit
+* React Router
+* Tailwind CSS
+* JavaScript
+* Vite
+
+---
+
+# 📝 Assignment 9: Blog Application using CRUD
+
+## 📌 Problem Statement
+
+Develop a Blog Application using React.js supporting full CRUD operations, media content (text, images, videos), a 1000-word limit, and JSON Server (`db.json`) as a mock REST API.
+
+## 🎯 Prerequisites
+
+* CRUD Operations
+* REST API
+* Axios
+
+## ✨ Features
+
+* Add, Edit, View & Delete Blog Posts
+* Support for Text, Images, and Videos
+* 1000-Word Content Limit Validation
+* Search Blog by Keyword
+* JSON Server Mock API (`db.json` with `blogs` collection)
+* Loading Indicator, API Error Message & Empty State Handling
+
+## 🧩 Main Concepts
+
+* REST API & CRUD
+* Axios / HTTP Requests
+* Form & Word-Limit Validation
+* Loading, Error & Empty States
+* React Router
+
+## 🛠️ Technologies
+
+* React.js
+* React Router
+* Axios
+* JSON Server
+* JavaScript
+* JSX
+* CSS
+* Vite
+
+---
+
+# 🎬 Assignment 10: Movie Search Application
+
+## 📌 Problem Statement
+
+Create a movie search application using the OMDb API with search optimization, pagination, movie details, and favorites management.
+
+## 🎯 Prerequisites
+
+* Third-party APIs
+* Debouncing
+* Search Optimization
+
+## ✨ Features
+
+* Movie Search with Debouncing
+* Movie Details View
+* Ratings & Poster Display
+* Pagination
+* Favorites (Add to & Select from Favorites)
+
+## 🔌 API
+
+The application uses the **OMDb API** to fetch movie listings and detailed movie metadata.
+
+## 🧩 Main Concepts
+
+* Third-party API Integration
+* Debouncing & Search Optimization
+* Pagination
+* Favorites State Management
+* Dynamic Routing
+
+## 🛠️ Technologies
+
+* React.js
+* OMDb API
+* Axios
+* React Router
+* Tailwind CSS
+* JavaScript
+* Vite
+
+---
+
+# 📊 Assignment 11: React Dashboard
+
+## 📌 Problem Statement
+
+Develop an analytics dashboard for an order management system displaying KPI widgets, graphical trends, status indicators, and multi-criteria filtering.
+
+## 🎯 Prerequisites
+
+* Dashboard Design
+* Charts
+* Tables
+
+## ✨ Features
+
+* KPI Widgets (Revenue, Sales, Orders, Customers, Recent Orders)
+* Revenue / Sales Trend Line Chart
+* Order Status Pie Chart
+* Colored Order Status Indicators (`Completed`, `Processing`, `Pending`, `Cancelled`)
+* Filter by Date Range, Category, and Status
+
+## 🧩 Main Concepts
+
+* Analytics Dashboard Layout
+* Data Visualization
+* Tabular Data & Filtering
+* Material UI Theming & Components
+
+## 🛠️ Technologies
+
+* React.js
+* Material UI (`@mui/material`)
+* Recharts
+* React Router
+* JavaScript
+* Vite
+
+---
+
+# 🛍️ Assignment 12: E-Commerce Application (Redux Toolkit)
+
+## 📌 Problem Statement
+
+Develop an E-Commerce Application powered by Redux Toolkit (`Smart-Shopping`) fetching products from the Fake Store API, with cart, authentication, checkout, order history, persistence, and unit tests.
+
+## 🎯 Prerequisites
+
+* Redux Toolkit (`configureStore()`, `createSlice()`, `createAsyncThunk()`, `extraReducers`, `createEntityAdapter()`)
+* Memoized Selectors & Custom Middleware
+* State Persistence & Testing
+
+## ✨ Features
+
+* Fetch Products from Fake Store API
+* Category View & Product Details
+* Search, Sort, and Filter Products
+* Cart Management (Add, Quantity Update, Subtotal, Discounts, Tax & Final Price)
+* Simulated Login/Logout & Protected Routes
+* Checkout Workflow, Order Confirmation & Order History
+* Loading, Failure & Empty State Handling
+* Persistent Cart & User Preferences across Refreshes
+
+## 🧩 Main Concepts
+
+* Normalized Entities (`createEntityAdapter()`)
+* Async Thunks & Request Lifecycle (`pending` / `fulfilled` / `rejected`)
+* Memoized Selectors & Derived Totals
+* Custom Middleware (Action Logging / Analytics)
+* Reducers, Selectors & Async Flow Testing
+
+## 🛠️ Technologies
+
+* React.js
+* Redux Toolkit & React Redux
+* React Router
+* Fake Store API
+* Tailwind CSS
+* Vitest & Testing Library
+* Vite
+
+---
+
+# 🎓 Assignment 13: Student Attendance Management System
+
+## 📌 Problem Statement
+
+Build a centralized Student Attendance Management System using Redux Toolkit to manage student records, mark/update attendance, track low-attendance alerts, visualize analytics, and export CSV reports.
+
+## 🎯 Prerequisites
+
+* Redux Toolkit (`configureStore()`, `createSlice()`, `createAsyncThunk()`, `extraReducers`)
+* `useDispatch()` & `useSelector()`
+* Multiple Slices, Derived State & Memoized Selectors
+* Middleware, State Persistence & Testing
+
+## ✨ Features
+
+* Add, Edit & Delete Student Records (ID, Name, Department, Semester, Section, Email)
+* Search by ID/Name & Filter by Department, Semester, or Section
+* Class Selection by Date, Subject, Semester, and Section
+* Mark & Update Attendance (`Present (P)`, `Absent (A)`, `Internship Placed (PL)`, `Official Engagement (E)`)
+* Duplicate Attendance Prevention (per Student, Subject & Date)
+* Live Counters (Total, Present, Absent, Late) & Individual Attendance Percentages
+* Configurable Low-Attendance Alert Threshold (e.g., 45%)
+* Daily & Monthly Reports Filtered by Student, Subject, Semester & Date Range
+* Attendance Percentage Charts & CSV Report Export
+
+## 🧩 Main Concepts
+
+* Multi-Slice Store (Students, Attendance, Filters)
+* Derived State & Memoized Selectors
+* Async Thunks & API State Handling
+* Action Logging Middleware & `redux-persist`
+* Reducers, Selectors & Attendance Calculation Testing
+
+## 🛠️ Technologies
+
+* React.js
+* Redux Toolkit & React Redux
+* `redux-persist`
+* Recharts
+* React Router
+* Vitest & Testing Library
+* Vite
+
+---
+
 # 📂 General Project Structure
 
 Each assignment is maintained as an independent React project.
@@ -459,7 +722,19 @@ Frontend-Development-Assignments/
 │
 ├── Smart-Task-Manager/
 │
-└── Authentication-System/
+├── Authentication-System/
+│
+├── Expense-Tracker/
+│
+├── Blog-Application/
+│
+├── Movie-Search-Application/
+│
+├── React-Dashboard/
+│
+├── Smart-Shopping/
+│
+└── Student-Attendance-Management-System/
 ```
 ---
 
@@ -531,4 +806,4 @@ personal-portfolio-flame-omega-85.vercel.app
 
 These projects were created for educational and academic purposes to demonstrate different concepts of modern React.js development.
 
-Each assignment focuses on a specific set of React concepts and progressively builds knowledge from basic components to routing, state management, API integration, and authentication.
+Each assignment focuses on a specific set of React concepts and progressively builds knowledge from basic components to routing, state management, API integration, authentication, data visualization, and Redux Toolkit.
