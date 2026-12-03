@@ -22,7 +22,7 @@ import EmptyState from '../components/EmptyState';
 import { CATEGORIES, formatDate, getReadingTime, getCategoryBadgeClass, DEFAULT_FALLBACK_IMAGE } from '../utils/helpers';
 
 export default function Home() {
-  const { blogs, loading, error, isOffline, fetchBlogs } = useBlogs();
+  const { blogs, loading } = useBlogs();
   const [heroSearch, setHeroSearch] = useState('');
   const navigate = useNavigate();
 
@@ -45,16 +45,6 @@ export default function Home() {
 
   return (
     <div className="home-page-root">
-      {/* Offline Alert Banner */}
-      {isOffline && (
-        <div className="offline-notice-banner">
-          <div className="container banner-inner">
-            <span><strong>Server Notice:</strong> JSON Server is offline. Please start it with <code>npm run server</code> to load live posts.</span>
-            <button className="btn btn-sm btn-secondary" onClick={fetchBlogs}>Retry</button>
-          </div>
-        </div>
-      )}
-
       {/* Hero Section */}
       <section className="hero-section">
         <div className="hero-ambient-glow" aria-hidden="true" />
@@ -122,7 +112,7 @@ export default function Home() {
             <div className="stat-divider" />
             <div className="stat-item">
               <span className="stat-number">100%</span>
-              <span className="stat-label">REST CRUD</span>
+              <span className="stat-label">Frontend CRUD</span>
             </div>
           </div>
         </div>
@@ -310,9 +300,9 @@ export default function Home() {
               <div className="highlight-icon-box">
                 <Zap size={24} />
               </div>
-              <h3 className="highlight-card-title">Axios & REST Architecture</h3>
+              <h3 className="highlight-card-title">Instant Frontend Architecture</h3>
               <p className="highlight-card-desc">
-                Clean API abstraction decoupling frontend components from network calls via an asynchronous JSON Server REST backend.
+                100% client-side React application with zero backend setup required—create, edit, and manage posts seamlessly in the browser.
               </p>
             </div>
 

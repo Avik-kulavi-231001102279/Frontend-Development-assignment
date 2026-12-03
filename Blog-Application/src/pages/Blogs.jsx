@@ -10,7 +10,7 @@ import EmptyState from '../components/EmptyState';
 import { CATEGORIES } from '../utils/helpers';
 
 export default function Blogs() {
-  const { blogs, loading, error, isOffline, fetchBlogs } = useBlogs();
+  const { blogs, loading, error, fetchBlogs } = useBlogs();
   const [searchParams, setSearchParams] = useSearchParams();
 
   // Initialize filters from URL search params
@@ -138,19 +138,6 @@ export default function Blogs() {
 
       {/* Main Content Area */}
       <div className="container blogs-main-container">
-        {/* Offline Banner if JSON Server offline */}
-        {isOffline && (
-          <div className="offline-notice-banner">
-            <div className="banner-inner">
-              <span><strong>Server Notice:</strong> JSON Server is offline. Please start it with <code>npm run server</code>.</span>
-              <button className="btn btn-sm btn-secondary" onClick={fetchBlogs}>
-                <RefreshCw size={14} />
-                <span>Retry</span>
-              </button>
-            </div>
-          </div>
-        )}
-
         {/* Search & Filter Controls Bar */}
         <div className="blogs-toolbar-card">
           <div className="toolbar-top-row">
@@ -212,12 +199,12 @@ export default function Blogs() {
         {/* Blog Posts Display */}
         {loading ? (
           <Loading type="cards" count={6} />
-        ) : error && isOffline ? (
+        ) : error ? (
           <EmptyState
-            type="offline"
-            title="JSON Server Not Responding"
-            description="The REST backend is unreachable. Make sure you run 'npm run server' in your terminal."
-            actionText="Try Reconnecting"
+            type="error"
+            title="Unable to Load Blogs"
+            description={error}
+            actionText="Retry"
             onAction={fetchBlogs}
           />
         ) : blogs.length === 0 ? (

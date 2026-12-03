@@ -21,13 +21,13 @@ export default function Footer() {
               </span>
             </Link>
             <p className="footer-tagline">
-              A modern, high-performance blog publishing and knowledge-sharing platform built with React, Vite, Axios, and REST architecture.
+              A modern, high-performance blog publishing and knowledge-sharing platform built with React and Vite.
             </p>
             <div className="footer-tech-tags">
               <span className="tech-tag">React 18</span>
               <span className="tech-tag">Vite</span>
-              <span className="tech-tag">Axios</span>
-              <span className="tech-tag">JSON Server</span>
+              <span className="tech-tag">React Router</span>
+              <span className="tech-tag">Lucide Icons</span>
             </div>
           </div>
 

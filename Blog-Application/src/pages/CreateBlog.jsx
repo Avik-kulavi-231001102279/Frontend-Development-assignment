@@ -131,9 +131,7 @@ export default function CreateBlog() {
       toast.success('Blog published successfully!');
       navigate(`/blogs/${createdBlog.id}`);
     } catch (err) {
-      const msg = err.code === 'ERR_NETWORK'
-        ? 'Cannot connect to JSON Server. Make sure "npm run server" is active.'
-        : (err.response?.data?.message || 'Failed to create blog. Please try again.');
+      const msg = err.response?.data?.message || err.message || 'Failed to create blog. Please try again.';
       toast.error(msg);
     } finally {
       setSubmitting(false);

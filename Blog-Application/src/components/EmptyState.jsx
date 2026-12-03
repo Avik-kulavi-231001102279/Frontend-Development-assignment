@@ -20,8 +20,8 @@ export default function EmptyState({
     defaultDesc = 'We could not find any blogs matching your criteria. Try adjusting your search keywords or filter category.';
   } else if (type === 'error' || type === 'offline') {
     DefaultIcon = AlertCircle;
-    defaultTitle = 'Unable to connect to BlogSphere API';
-    defaultDesc = 'JSON Server is currently unavailable. Please verify that the mock server is running on http://localhost:3000.';
+    defaultTitle = 'Unable to load blog posts';
+    defaultDesc = 'Something went wrong while loading your blog posts. Please try refreshing.';
   }
 
   const finalTitle = title || defaultTitle;

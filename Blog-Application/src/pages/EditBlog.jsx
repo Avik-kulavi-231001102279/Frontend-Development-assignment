@@ -66,7 +66,7 @@ export default function EditBlog() {
           setLoadError(
             err.response?.status === 404
               ? 'Blog post not found.'
-              : 'Failed to load blog data from JSON Server.'
+              : 'Failed to load blog data.'
           );
         }
       } finally {
@@ -171,9 +171,7 @@ export default function EditBlog() {
       toast.success('Blog post updated successfully!');
       navigate(`/blogs/${updated.id || id}`);
     } catch (err) {
-      const msg = err.code === 'ERR_NETWORK'
-        ? 'Cannot connect to JSON Server. Make sure "npm run server" is running.'
-        : (err.response?.data?.message || 'Failed to update blog. Please try again.');
+      const msg = err.response?.data?.message || err.message || 'Failed to update blog. Please try again.';
       toast.error(msg);
     } finally {
       setSubmitting(false);

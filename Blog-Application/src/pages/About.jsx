@@ -27,19 +27,19 @@ export default function About() {
       category: 'Build Tool'
     },
     {
-      name: 'Axios',
-      desc: 'Promise-based HTTP client for all REST operations with robust timeout & error handling.',
-      category: 'HTTP Client'
-    },
-    {
-      name: 'JSON Server',
-      desc: 'Zero-config full REST mock API server persisting all data directly to db.json.',
-      category: 'REST Mock Backend'
-    },
-    {
       name: 'React Router v6',
       desc: 'Declarative, dynamic client-side routing with URL search param synchronizations.',
       category: 'Navigation'
+    },
+    {
+      name: 'LocalStorage Engine',
+      desc: 'Instant zero-backend persistence layer keeping all created and edited posts in the browser.',
+      category: 'Client Storage'
+    },
+    {
+      name: 'CSS3 Design System',
+      desc: 'Modular CSS custom properties powering responsive grids and seamless dark/light themes.',
+      category: 'Styling'
     },
     {
       name: 'Lucide React',
@@ -49,14 +49,14 @@ export default function About() {
   ];
 
   const highlights = [
-    'Complete REST CRUD lifecycle (Create, Read, Update, Delete) via dedicated Axios client.',
+    'Complete frontend CRUD lifecycle (Create, Read, Update, Delete) with instant browser persistence.',
     'Strict 1000-word content limit with live word counter and warning alerts.',
     'Rich media integration with YouTube, Vimeo, and direct video embeds.',
     'Comprehensive search across titles, authors, categories, and content keywords.',
     'Clean category filtering (8 predefined categories) with live count tags.',
     'Dual-theme architecture with seamless dark and light modes.',
     'Non-intrusive Toast notification system and accessible delete confirmation dialogs.',
-    'Zero localStorage dependency for blog storage; 100% db.json persistence.'
+    '100% client-side execution — runs immediately with a single npm run dev command.'
   ];
 
   return (
@@ -91,10 +91,10 @@ export default function About() {
 
           <div className="about-text-content">
             <p>
-              <strong>BlogSphere</strong> is built to satisfy strict frontend engineering specifications while delivering a premium SaaS look and feel. Every blog post is managed through a central mock REST API powered by <code>json-server</code>, simulating real-world production client-server communication.
+              <strong>BlogSphere</strong> is built with modern frontend engineering practices while delivering a premium SaaS look and feel. Every blog post is managed purely on the client side using React hooks and browser persistence, requiring zero external servers.
             </p>
             <p>
-              The application strictly isolates API requests inside <code>src/services/api.js</code> using Axios, ensuring that React components remain purely presentational and reactive. Data is never cached or stored in browser storage (<code>localStorage</code> / <code>sessionStorage</code>), guaranteeing that all updates propagate cleanly across the server.
+              The application cleanly isolates data operations inside <code>src/services/api.js</code> and pre-seeds realistic sample articles from <code>src/data/initialBlogs.js</code>, ensuring that UI components remain modular, reactive, and easy to maintain.
             </p>
           </div>
         </div>

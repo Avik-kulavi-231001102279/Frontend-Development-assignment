@@ -315,7 +315,7 @@ export default function BlogDetails() {
       <ConfirmDialog
         isOpen={isDeleteModalOpen}
         title="Delete Blog Post"
-        message="Are you sure you want to delete this blog post? This will permanently remove it from db.json."
+        message="Are you sure you want to delete this blog post? This action cannot be undone."
         blogTitle={blog.title}
         confirmText="Yes, Delete Post"
         cancelText="Keep Post"

@@ -2,7 +2,7 @@
 
 ![BlogSphere Banner](https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=1200&auto=format&fit=crop)
 
-A complete, modern, and professional SaaS-style Blog Management System built with **React.js**, **Vite**, **Axios**, and **JSON Server**.
+A complete, modern, and professional 100% frontend SaaS-style Blog Management System built with **React.js** and **Vite**. Runs immediately with `npm run dev` with zero backend required.
 
 ---
 
@@ -10,14 +10,13 @@ A complete, modern, and professional SaaS-style Blog Management System built wit
 
 * **Modern SaaS Interface**: Minimalist design with white and dark navy primary colors, subtle blue accents, and responsive layout across Desktop, Tablet, and Mobile.
 * **Dual Theme Support**: Seamless dark and light themes with smooth transitions and theme persistence.
-* **Full REST CRUD**: Create, Read, Update, and Delete blogs via an asynchronous JSON Server REST backend decoupled inside `src/services/api.js`.
+* **Full Client-Side CRUD**: Create, Read, Update, and Delete blogs instantly with browser `localStorage` persistence pre-seeded with 8 sample articles.
 * **1000-Word Guardrail**: Dynamic live word counter with progressive visual warnings and client-side validation that prevents submissions exceeding 1000 words.
 * **Live Previews**: Instant visual preview of featured images and responsive embeds for YouTube and Vimeo videos.
 * **Search & Filter**: Real-time keyword search (title, author, content) paired with category filter pills and sorting (Latest, Oldest, Title A-Z, Title Z-A).
 * **Reading Time Estimator**: Automatic reading time calculation based on ~200 words per minute.
 * **Safe Deletion**: Accessible confirmation dialog modal preventing accidental post deletion.
 * **Toast Notification System**: Non-intrusive floating feedback for create, update, delete, and validation events.
-* **Graceful Degradation**: Offline indicators, loading skeletons, image error fallbacks, and tailored empty states.
 
 ---
 
@@ -27,10 +26,9 @@ A complete, modern, and professional SaaS-style Blog Management System built wit
 | :--- | :--- |
 | **React 18** | Component architecture, Hooks, and Context API |
 | **Vite 6** | Lightning-fast development server and production bundler |
-| **Axios** | Promise-based HTTP client for all REST operations |
-| **JSON Server** | Zero-config mock REST API persisting to `db.json` |
 | **React Router DOM v6** | Declarative routing with URL search param sync |
 | **Lucide React** | Clean, modern SVG icons |
+| **LocalStorage** | Zero-backend client-side data persistence |
 | **HTML5 & CSS3** | Custom modular CSS variables and responsive design |
 
 ---
@@ -39,7 +37,6 @@ A complete, modern, and professional SaaS-style Blog Management System built wit
 
 ```
 BlogSphere/
-├── db.json                     # Mock REST API database (8 sample posts)
 ├── package.json                # Project dependencies and scripts
 ├── vite.config.js              # Vite configuration
 ├── index.html                  # HTML entry point with Google Fonts
@@ -48,6 +45,9 @@ BlogSphere/
 └── src/
     ├── main.jsx                # Application root entry point
     ├── App.jsx                 # Routing and Layout wrapper
+    │
+    ├── data/
+    │   └── initialBlogs.js     # Bundled sample blog posts (8 articles)
     │
     ├── components/             # Reusable UI components
     │   ├── Navbar.jsx          # Sticky navigation with theme toggle & mobile drawer
@@ -66,7 +66,7 @@ BlogSphere/
     │   ├── Blogs.jsx           # All blogs with search, filters & sort
     │   ├── BlogDetails.jsx     # Full blog reading view with video & actions
     │   ├── CreateBlog.jsx      # Blog creation form with live word counter
-    │   ├── EditBlog.jsx        # Blog edit form pre-populated from API
+    │   ├── EditBlog.jsx        # Blog edit form pre-populated from storage
     │   └── About.jsx           # System architecture and technical overview
     │
     ├── context/                # Global React contexts
@@ -77,7 +77,7 @@ BlogSphere/
     │   └── useBlogs.js         # Custom hook for fetching and managing blogs
     │
     ├── services/
-    │   └── api.js              # Reusable Axios REST API client
+    │   └── api.js              # Frontend blog persistence service (localStorage)
     │
     ├── utils/
     │   └── helpers.js          # Reading time, word count, date formatting
@@ -104,39 +104,11 @@ Ensure you have **Node.js (v18+)** and **npm** installed.
 npm install
 ```
 
-### 3. Start the Mock REST API (JSON Server)
-In a separate terminal window, start JSON Server on port 3000:
-```bash
-npm run server
-```
-The REST API will be accessible at `http://localhost:3000/blogs`.
-
-### 4. Start the Vite Frontend Development Server
-In your main terminal, start the development server:
+### 3. Start the Application
 ```bash
 npm run dev
 ```
 Open your browser and navigate to `http://localhost:5173`.
-
-### 5. Running Both Concurrently
-Alternatively, run both the backend mock server and frontend simultaneously with a single command:
-```bash
-npm run dev:all
-```
-
----
-
-## 📡 REST API Endpoints
-
-The application interacts with JSON Server via standard REST endpoints configured at `http://localhost:3000`:
-
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| `GET` | `/blogs` | Retrieve all blog posts |
-| `GET` | `/blogs/:id` | Retrieve a single blog post by its unique ID |
-| `POST` | `/blogs` | Create and persist a new blog post |
-| `PUT` | `/blogs/:id` | Update an existing blog post |
-| `DELETE` | `/blogs/:id` | Permanently delete a blog post |
 
 ---
 
@@ -157,4 +129,3 @@ npm run preview
 
 ## 📝 License
 Created for Academic and Professional Demonstration.
-
